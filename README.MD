@@ -124,5 +124,5 @@ npm run dev
 
 ## 🔹 Author
 
-**Ayan Choudhary**
+**Rishav kumar**
 *(Enhanced by Antigravity Agent)*
